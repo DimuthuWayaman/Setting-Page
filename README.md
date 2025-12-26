@@ -1,16 +1,57 @@
-# profile
+# ⚙️ Settings Page UI
 
-Profile Page in Flutter
+A clean and modern **Settings Page** UI built with **Flutter**. This standalone screen features a user profile section at the top, a non-functional theme toggle (light/dark mode switch), and a list of settings options presented as elegant list cards.
 
-## Getting Started
+Perfect as a reusable settings screen for any Flutter app or as a UI practice project!
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 👤 **Profile Header** – Displays a circular profile image, user name, and email/subtitle.
+- 🌙 **Theme Toggle** – Beautiful switch for light/dark mode (visual only – not connected to actual theme change).
+- 📋 **Settings List Cards** – Scrollable list of settings options (e.g., Account, Notifications, Privacy, About) with icons, titles, subtitles, and trailing arrows/switches.
+- 🎨 **Modern & Responsive Design** – Clean Material Design with proper spacing, shadows, and smooth feel.
+- 🧩 **Easy to Extend** – Simple structure, ready to add more options or make the toggle functional.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🌳 Branches
+
+- **`master`** – 🔥 *Latest stable version with all UI features implemented.*
+
+> **Note:** Always use the `master` branch when cloning or referencing the latest code.
+
+---
+
+## 🛠️ Tech Stack
+
+- 💙 **Flutter** – Cross-platform framework for building beautiful native apps.
+- 🎯 **Dart** – Programming language used with Flutter.
+
+*(No additional packages required – pure Flutter widgets!)*
+
+---
+
+## 🚀 Getting Started
+
+### ✅ Prerequisites
+
+Make sure you have the following installed:
+
+- [Flutter SDK](https://flutter.dev/docs/get-started/install) (version 3.0.0 or higher)
+- Dart SDK (included with Flutter)
+- A code editor (VS Code, Android Studio, etc.)
+- Git
+- An emulator or physical device for testing
+
+---
+
+### 📦 Installation
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/yourusername/settings-page-ui.git
+cd settings-page-ui
+flutter pub get
